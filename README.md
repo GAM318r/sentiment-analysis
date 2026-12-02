@@ -2,7 +2,9 @@
 
 **Student:** Gregory Meeks  
 **Course:** COP4023 – Programming Languages
+Google Colab Link: https://colab.research.google.com/drive/1aV271rJX5t8xVMc9p7UPMLQNWHQVA_Bv?usp=sharing
 
+GitHub Repository: https://github.com/GAM318r/sentiment-analysis
 ## Project Description
 
 This project uses Natural Language Processing (NLP) and a Long Short-Term Memory (LSTM) neural network to classify customer reviews as positive or negative.
